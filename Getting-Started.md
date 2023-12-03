@@ -73,4 +73,4 @@ Each 4 elements in the array is one pixel, ordered RGBa: red, green, blue, and r
 await tree.update_image(arr)
 ```
 
-If you want to do more complex things with the LEDs, move onto the [Advanced] guide!
+If you want to do more complex things with the LEDs, move onto the [[Advanced]] guide!
