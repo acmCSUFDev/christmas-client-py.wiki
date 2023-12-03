@@ -3,7 +3,7 @@ If you're looking to write Python for Blinking Lights, you're in the right place
 > [!IMPORTANT]
 > If you're looking to write **TypeScript** or **JavaScript**, you need the [TS version](https://github.com/acmCSUFDev/christmas-client-js) of this library. We don't have libraries for other programming languages, but if you know how to work with `protobuf`, we have a [protocol file](https://github.com/acmCSUFDev/christmasd/blob/main/christmas.proto).
 
-To start, we're going to focus on working with images. If you want to work directly with the LEDs, see the [advanced guide].
+To start, we're going to focus on working with images. If you want to work directly with the LEDs, see the [[Advanced]] guide.
 
 ## Quick Start
 
